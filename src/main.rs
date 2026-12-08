@@ -5,6 +5,7 @@ use days::day2;
 use days::day3;
 use days::day4;
 use days::day5;
+use days::day6;
 
 fn main() {
     // day1::solve1();
@@ -16,5 +17,7 @@ fn main() {
     // day4::solve1();
     // day4::solve2();
     // day5::solve1();
-    day5::solve2();
+    // day5::solve2();
+    // day6::solve1();
+    day6::solve2();
 }
