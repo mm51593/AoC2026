@@ -1,11 +1,14 @@
 mod days;
 
+
 use days::day1;
 use days::day2;
 use days::day3;
 use days::day4;
 use days::day5;
 use days::day6;
+use days::day7;
+use days::day8;
 
 fn main() {
     // day1::solve1();
@@ -19,5 +22,9 @@ fn main() {
     // day5::solve1();
     // day5::solve2();
     // day6::solve1();
-    day6::solve2();
+    // day6::solve2();
+    // day7::solve1();
+    // day7::solve2();
+    // day8::solve1();
+    day8::solve2();
 }
